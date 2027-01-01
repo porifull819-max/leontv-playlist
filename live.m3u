@@ -2397,8 +2397,6 @@ https://s.emisoras.tv:8081/diostevekids/index.m3u8
 https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-kids-latin-america-387f33e092.png" group-title="Kids",Discovery Kids
 https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-kids.png" group-title="Kids",Discovery Kids Brazil
-http://45.228.234.30:16000/play/a01s/index.m3u8
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_92666995d4995d2bb46b92598d2b3e48_playmist_disney_channel_400x400.jpg" group-title="Kids",Disney Channel
 https://tvsen7.aynaott.com/disney/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-channel-india.png" group-title="Kids",Disney Channel
